@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage[a4paper,margin=1.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\setlength{\parindent}{0pt}
+\newcommand{\fittable}[1]{%
+  \begin{adjustbox}{max width=\textwidth}\input{#1}\end{adjustbox}}
+\begin{document}
+\section*{Results}
+\fittable{results_main.tex}\clearpage
+\fittable{results_strata.tex}\clearpage
+\fittable{descriptives.tex}\clearpage
+\fittable{flow.tex}\clearpage
+\newcommand{\fitfig}[1]{%
+  \begin{center}%
+  \includegraphics[width=\linewidth,height=0.92\textheight,keepaspectratio]{#1}%
+  \end{center}}
+\fitfig{fig_trajectories.pdf}\clearpage
+\fitfig{fig_forest.pdf}\clearpage
+\fitfig{fig_did.pdf}
+\end{document}

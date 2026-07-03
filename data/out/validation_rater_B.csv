@@ -1,0 +1,201 @@
+id,repo_id,commit_url,message,true_label
+1,gitpod-io/gitpod,https://github.com/gitpod-io/gitpod/commit/2cd06706f6276242ea51ff2c6402ecc746fe3aef,Fix prebuild lookup for prebuilds run in reverse-chronological order (#20360),1
+2,supabase/cli,https://github.com/supabase/cli/commit/100ae60b493ac18a58574f614085c49e1681c063,fix: do not override collation on pg 15.8 (#3579),1
+3,python-trio/sniffio,https://github.com/python-trio/sniffio/commit/e4a54cf930510cfcd715e304a0633f8e08ad34b0,"Add Python 3.13, 3.14, and free threaded 3.14t to the testing (#55)",0
+4,sfakir/feiertagejs,https://github.com/sfakir/feiertagejs/commit/ccf30e13e88e2f3750798756241681497acac1be,release 1.4.1,0
+5,react-native-community/upgrade-helper,https://github.com/react-native-community/upgrade-helper/commit/c63ac98fd1e732d4c71434106e94cfd43bff826f,Merge pull request #388 from shubh73/fix/ui-improvements,0
+6,duyet/clickhouse-monitoring,https://github.com/duyet/clickhouse-monitoring/commit/3bd836a5f8663ad034029fd82edffbc6ea05c3e8,Merge pull request #529 from duyet/fix/charts-missing-axis-labels-528,1
+7,h3poteto/whalebird-desktop,https://github.com/h3poteto/whalebird-desktop/commit/f70e0b7637feed535cc5409c7903222d81425828,New translations translation.json (Indonesian),0
+8,Oyl-Wallet/oyl-sdk,https://github.com/Oyl-Wallet/oyl-sdk/commit/192337aca045f1b3b485f326802cc7cf0127d322,rbf tx,0
+9,Salamek/cron-descriptor,https://github.com/Salamek/cron-descriptor/commit/cb8a5d43deff4817bd25e35334570334eab2468d,Merge pull request #91 from cclauss/patch-1,0
+10,owncloud/cdperf,https://github.com/owncloud/cdperf/commit/b2bb5bfb20409bab4a39b908e7d75eacd5e5a694,[OCISDEV-228] Fix typo,0
+11,markdrago/pgsanity,https://github.com/markdrago/pgsanity/commit/5fb3ce7ddfc62755d077657e2e58b62cff620b50,Merge pull request #35 from fernandahf/master-make-this-repo-pre-commit-hook-fer,0
+12,mxstbr/mxstbr.com,https://github.com/mxstbr/mxstbr.com/commit/6f3ac0a9232fe95e12afae047291da6bd0dfe4cb,protect,0
+13,gbroques/openafpm-cad-core,https://github.com/gbroques/openafpm-cad-core/commit/b424ff51f47f4fb1d00d3afa1420e31fe81da32f,Reference WindTurbineShape instead of RotorDiskRadius,0
+14,Pinelab-studio/pinelab-vendure-plugins,https://github.com/Pinelab-studio/pinelab-vendure-plugins/commit/7d89ff93bf53a0c59d8eef9fa428160fac4bf0b7,Merge pull request #593 from Pinelab-studio/feat/server-side-metrics,0
+15,gpoore/pythontex,https://github.com/gpoore/pythontex/commit/c11b74ee39d4162d8eaa0f0570f194268d45ba86,replaced doctype tex with texminted for Weave.jl (#219),0
+16,python-humanize/humanize,https://github.com/python-humanize/humanize/commit/1354f23cd2066f3b3a71c82326be557caf1bf08e,Generate translation binaries during release,0
+17,vercel/ai,https://github.com/vercel/ai/commit/640f418c9f6bdde266de4261b073ab55bb66e764,fix(docs): add `Message` import (#5247),0
+18,tkem/cachetools,https://github.com/tkem/cachetools/commit/f0853669c34aa8589f91049969ffc9421645492b,Fix Cache.popitem test.,1
+19,owncloud/cdperf,https://github.com/owncloud/cdperf/commit/2baff078586449a0119fb65e0d0ac71b56fcbfd0,- make load test work with Keycloak 26,0
+20,cool-team-official/cool-admin-midway,https://github.com/cool-team-official/cool-admin-midway/commit/770a1cc91661b4919460d62906cf68d22203388a,fix pg,1
+21,Alchemist0823/three.quarks,https://github.com/Alchemist0823/three.quarks/commit/9de50b79da201febfb19e9bab0d9679b528344f2,Upgrade Three.js from 0.165.0 to 0.182.0 (#106),1
+22,ResilienceWeb/resilience-web,https://github.com/ResilienceWeb/resilience-web/commit/29ee7cb50a9f562b0c4e2696afaa02bd100a9d34,Fix url in sitemap,1
+23,vercel/on-demand-isr,https://github.com/vercel/on-demand-isr/commit/49d81e5425377f6795679afedaa4ae7cb77cc47e,Merge pull request #4845 from vercel:moore-adding-back-isr,0
+24,CoderWanFeng/python-office,https://github.com/CoderWanFeng/python-office/commit/6fb8db5c0658b2483380487b6765fe937722576c,发布1.0.1：增加发票识别功能,0
+25,satnaing/terminal-portfolio,https://github.com/satnaing/terminal-portfolio/commit/a98cfab6655f7355dca22ae3be40ca9c9737376b,📝 Add terminal portfolio demo examples using jinno (#27),0
+26,aorwall/moatless-tools,https://github.com/aorwall/moatless-tools/commit/2b849be2014f9ee89e09ca3d0c604c1390ed5c37,UV lock,0
+27,gpoore/pythontex,https://github.com/gpoore/pythontex/commit/5f2eba660fec79f5354e4f465ca18e9458eedcf0,fixed typos (closes #187),0
+28,sfeir-open-source/sfeir-school-angular,https://github.com/sfeir-open-source/sfeir-school-angular/commit/5ca7a65d5f2721c7a93cc7b34606cedd9f62ec59,docs: update theme to v4.0.0-rc-15 (#80),0
+29,pygithub/pygithub,https://github.com/pygithub/pygithub/commit/3234a21f7062bc1bc3b55f8077edb20ca3bdcdd9,Allow for repo strings in all `Team` repo methods (#3356),0
+30,kirill-markin/chatgpt-telegram-bot-telegraf,https://github.com/kirill-markin/chatgpt-telegram-bot-telegraf/commit/e560a3bf37e948cf86924eda2f33ce0a2d69a35c,current date in the system message,0
+31,NginxProxyManager/nginx-proxy-manager,https://github.com/NginxProxyManager/nginx-proxy-manager/commit/221c3eddbc5d2b73b1c11020ec13fb481f954be2,Merge pull request #4919 from lastsamurai26/develop,0
+32,destruc7i0n/bedrock-dot-dev,https://github.com/destruc7i0n/bedrock-dot-dev/commit/0139966be7f43c534d11841359b346bebedb56ac,astro v6,0
+33,udecode/plate,https://github.com/udecode/plate/commit/d77aa79cc2a94f75a3b1c2e642c39f7584c36ccd,Add changeset,0
+34,Salamek/cron-descriptor,https://github.com/Salamek/cron-descriptor/commit/9ac9ea44ef92f886cb593177d6a72b0f6165da5b,New version 2.0.2,0
+35,matcom/hulk,https://github.com/matcom/hulk/commit/8aa585dc95cf64a371774249e63ecd302e09950b,Add generation,0
+36,AdguardTeam/AdGuardVPNExtension,https://github.com/AdguardTeam/AdGuardVPNExtension/commit/45a41dc7689d91416ddd180df9169aadf5fb5738,skipci: Automatic increment build number,0
+37,commercetools/merchant-center-application-kit,https://github.com/commercetools/merchant-center-application-kit/commit/87055f179b9719e9a0de90526140d4777109ce16,refactor(scripts): no need for extra dep (#3716),0
+38,jazzband/tablib,https://github.com/jazzband/tablib/commit/f7e3f76553b437dc918ae4cefd84433bff73f011,Fix bug in ODS import regarding cells with empty strings,1
+39,wdm0006/pygeohash,https://github.com/wdm0006/pygeohash/commit/af804cbf418009ba2d80fbef3c2fdfd2f1aef1ed,added input validations (#41),0
+40,getsentry/sentry-python,https://github.com/getsentry/sentry-python/commit/1df6c9a9848db0a92a0ec35aa3e6c38c7a2c6b08,Fix custom model name (#4569),1
+41,pallets-eco/wtforms,https://github.com/pallets-eco/wtforms/commit/28f4e1fc02f179c6ddf0b13df0c7b688e73b9a10,Merge pull request #880 from subnix/fix/disabled-validator,1
+42,vinitkumar/.vim,https://github.com/vinitkumar/.vim/commit/27e0457183fe15b71365bb863fdd05e871619b74,fix: latest vimrc,1
+43,vercel/ai,https://github.com/vercel/ai/commit/0c324f7ca4d2e0993d218a5c9041c7ffab02f5f6,fix (provider/cohere): deal gracefully with tools with no parameters (#4755),1
+44,jjjake/internetarchive,https://github.com/jjjake/internetarchive/commit/06dd58b640df6444532267345d18d79b3ab95828,removed unused function,0
+45,Oyl-Wallet/oyl-sdk,https://github.com/Oyl-Wallet/oyl-sdk/commit/b77bd067aad35c9d623f772acac5e9805be875c8,update,0
+46,tutur3u/platform,https://github.com/tutur3u/platform/commit/b62f8c72063db90d9c1a4b1c21ea32a7a18714db,refactor: update user management to use Partial<UserPrivateDetails> in user columns and row actions,0
+47,NginxProxyManager/nginx-proxy-manager,https://github.com/NginxProxyManager/nginx-proxy-manager/commit/5acf287ea74bb04851c925bdd24ec2cb0b5fced1,Aligned Assignments and arrow-parens,0
+48,TanStack/router,https://github.com/TanStack/router/commit/a90d46418b96aa797928a2f9b8a06accedab4834,perf(solid-start): use srvx FastResponse (#6615),0
+49,gbroques/openafpm-cad-core,https://github.com/gbroques/openafpm-cad-core/commit/eecbe9ed5734aa39aeacf8743f9ef69935310bee,Fix 'Rotor disk assembly nuts' count,1
+50,yzh503/obsidian-aicommander-plugin,https://github.com/yzh503/obsidian-aicommander-plugin/commit/480378895928fdbb8e0a9e5054bb0628908848de,Update version,0
+51,vercel/on-demand-isr,https://github.com/vercel/on-demand-isr/commit/59051eae7807497ced2a259cfb922e47ff4d176d,"""use cache""",0
+52,ag2ai/FastStream,https://github.com/ag2ai/FastStream/commit/f1e661290dc55996c3f57204b0d1ce27f3f5ab85,docs: update Django integration guide and add FastStream ORM access e… (#2187),0
+53,yukimemi/dotfiles,https://github.com/yukimemi/dotfiles/commit/7a81ebafe4637a57d1c3787013141ae8534cce6d,feat(win-setup): Install dua-cli and clnch,0
+54,mbnuqw/sidebery,https://github.com/mbnuqw/sidebery/commit/bebe4e12a01a92db140c9c6aa355f1b5c2c6e27c,fix: sync popup: open tabs,1
+55,plasma-umass/scalene,https://github.com/plasma-umass/scalene/commit/bb27bb9ecd64bd0dadf34fb61e7612902f12479f,Added.,0
+56,remix-run/remix,https://github.com/remix-run/remix/commit/7941411f1587f4b2cb92620b8dffd61a0d36c8ee,Release multipart-parser@0.14.0,0
+57,ok-oldking/ok-script,https://github.com/ok-oldking/ok-script/commit/a1118b8a8b5480ecac7407b65ea5bd0621d3d3bc,Clarify Python version support and enhance documentation,0
+58,sfeir-open-source/sfeir-school-angular,https://github.com/sfeir-open-source/sfeir-school-angular/commit/0510a270260ee8ae41b61ddebb0f0d38e09077b8,feat: add Jest mocking and Angular Testing Library documentation,0
+59,google/matched_markets,https://github.com/google/matched_markets/commit/d040403e2b8898121be2234b05bb11c16cf07428,Ad safety check for outlier dates and fix a typo in documentation,0
+60,huggingface/diffusers,https://github.com/huggingface/diffusers/commit/3cb66865f7a27a9e1ed22de96dfe29b441d723dc,[LTX-Video] fix attribute adjustment for ltx. (#10426),1
+61,pylint-dev/pylint,https://github.com/pylint-dev/pylint/commit/1cc3be26169590bb549311f86d6727776445a87e,Check enums created with functional syntax against class name regex (#10661),0
+62,jpadilla/pyjwt,https://github.com/jpadilla/pyjwt/commit/3dd8ce2ebde113d8ba80bffed0f0fce366d880dd,Typing fix: use `float` instead of `int` for `lifespan` and `timeout` (#1068),1
+63,pylint-dev/pylint,https://github.com/pylint-dev/pylint/commit/3e81b49d26b46e9c90b344a61137b98998262570,Bump actions/setup-python from 5.4.0 to 5.5.0 (#10323),0
+64,marktennyson/fastapi-mailman,https://github.com/marktennyson/fastapi-mailman/commit/4383a71ee54af460f2fada08f89341a1f443b73e,Bump version 0.0.3 => 0.0.4,0
+65,ronreiter/interactive-tutorials,https://github.com/ronreiter/interactive-tutorials/commit/9945a933ce28547c81bc9a99ad5e89ff71669dcd,fix chapters (learn-c.org/de),1
+66,kirill-markin/chatgpt-telegram-bot-telegraf,https://github.com/kirill-markin/chatgpt-telegram-bot-telegraf/commit/ab68bd8d0e5dba7b9478807ccc8d0e6e72112c97,fix: Update GPT model version in configuration files,0
+67,Pinelab-studio/pinelab-vendure-plugins,https://github.com/Pinelab-studio/pinelab-vendure-plugins/commit/f151de933aaf4cd5f3a72dbd93d322e97775f060,feat(metrics): fixed e2e,0
+68,paramountric/digitaltwincityviewer,https://github.com/paramountric/digitaltwincityviewer/commit/509be09653ef37777ef0b3adecaafa8fdae6d994,chore: update variable management,0
+69,strudel-science/strudel-kit,https://github.com/strudel-science/strudel-kit/commit/4c85a56a572a9fe3823088274a6aaf67b9293718,Merge pull request #192 from codytodonnell/feature/tanstack-router,1
+70,smart-village-solutions/smart-village-app-app,https://github.com/smart-village-solutions/smart-village-app-app/commit/e6be31bf3030e567b4f1abb4f6c4216918534089,fix: adjust patch for `react-native-map-clustering`,1
+71,owncloud/cdperf,https://github.com/owncloud/cdperf/commit/a0f2b01fb28d0b7aaf803037e72d60ab8376f816,fix typo (#72),0
+72,i2y/castella,https://github.com/i2y/castella/commit/ecd8910d74a726267154030c4dee21d99fda2ec0,fix: some bugs in pt_frame and pt_painter,1
+73,Manzoomeh/BasisCore.Server.Edge,https://github.com/Manzoomeh/BasisCore.Server.Edge/commit/38c8da612d8e2ac4cb0228384a7f246ecf1a60e1,feat: add CORS headers to assign rooms endpoints,0
+74,kubev2v/forklift-console-plugin,https://github.com/kubev2v/forklift-console-plugin/commit/51a61013665459c0f7c492f38afbb091d74238f3,Fix cypress and pr template,0
+75,Rain120/qq-music-api,https://github.com/Rain120/qq-music-api/commit/9aaf39d7699e7affd907cb902afa548b1e0be50c,fix: correct syntax errors (#66),1
+76,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/commit/872be3cd81c85aa2b0c666107076b613f05cb359,DOC Fix rst substitution casing in README.rst (#32015),0
+77,gbroques/openafpm-cad-core,https://github.com/gbroques/openafpm-cad-core/commit/e879256e23ab40aa29235b0f08e6729c9b665282,Rotor_Disk_Front: Reference WindTurbineShape instead of RotorDiskRadius,0
+78,sfakir/feiertagejs,https://github.com/sfakir/feiertagejs/commit/1e1f5d4bb7c2233ba3cb9023a0e37ffa1344711f,Add missing holiday types to index.d.ts,0
+79,vitejs/vite,https://github.com/vitejs/vite/commit/db8bd412a8b783fe8e9f82d1a822b0534abbf5a3,"fix(css): resolve relative paths in sass, revert #20300 (#20349)",1
+80,approvals/ApprovalTests.Python,https://github.com/approvals/ApprovalTests.Python/commit/aa44561d94954301e92e48f1a92136ad3e36872d,. e Used default test reports path,0
+81,ag2ai/FastStream,https://github.com/ag2ai/FastStream/commit/d65c4a87ce62849dc71ced4ace33b21ce1450478,Merge pull request #2560 from ag2ai/fix/iterator-respect-parser,1
+82,stacksjs/stacks,https://github.com/stacksjs/stacks/commit/7647383f99708572ed9237e504601d6bbbfef6c0,"feat(server,auth,path,middleware): config-gated model loading + auth hardening",0
+83,Manzoomeh/BasisCore.Server.Edge,https://github.com/Manzoomeh/BasisCore.Server.Edge/commit/bad458d9d095b02873e39061e61daf1665092d05,Merge pull request #116 from Manzoomeh/qamsari/115-fix-cert-chain-error,1
+84,destruc7i0n/bedrock-dot-dev,https://github.com/destruc7i0n/bedrock-dot-dev/commit/83effc9f55a8315fb4d88c0ea45df537608aadd0,next 16 (#43),0
+85,PaloAltoNetworks/docusaurus-openapi-docs,https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/commit/583f64666d88e123170c8a4f6c78618ac1c0279f,Fix nested anyOf/oneOf schema rendering with lazy tabs (#1248),1
+86,huggingface/diffusers,https://github.com/huggingface/diffusers/commit/dd07b19e27b737d844f62a8107228591f8d7bca8,Prx (#12525),0
+87,vitejs/vite,https://github.com/vitejs/vite/commit/0c3bbe7b958234a1757223cc8953aa2529207547,release: create-vite@7.1.2,0
+88,supabase/cli,https://github.com/supabase/cli/commit/4f854bd3690e550a6d04c2f5622bc6a5d156ee25,chore(deps): bump supabase/postgres from 17.6.1.007 to 17.6.1.010 in /pkg/config/templates (#4210),0
+89,jpadilla/pyjwt,https://github.com/jpadilla/pyjwt/commit/ebc941de508f76acaa78defb15197092458f1874,Feat #1024: Add iterator for PyJWKSet (#1041),0
+90,hyperledger-cacti/cacti,https://github.com/hyperledger-cacti/cacti/commit/5aea32a93104e1abdc24de81a3d8f34c83b899b7,ci(satp-hermes): update release runners,0
+91,PrefectHQ/prefect,https://github.com/PrefectHQ/prefect/commit/b412e3214935e16b48270c9359b5939f5aab8c1a,Ignore errors when cleaning up after deploy integration test (#15768),0
+92,PaloAltoNetworks/docusaurus-openapi-docs,https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/commit/bdefdba88260ff06c26f0f1b6f542129c57505d7,Add AGENTS guidelines (#1179),0
+93,duyet/clickhouse-monitoring,https://github.com/duyet/clickhouse-monitoring/commit/6f81d4c342c09eb5b4a3aca5311fd872541c75f5,chore(deps): bump @babel/runtime from 7.26.0 to 7.27.0,0
+94,n-ce/ytify,https://github.com/n-ce/ytify/commit/188b938abb91b53c76599d122a8037185f6bb837,"refactor: [Library, Settings] Cloud Sync v2",0
+95,bogenpirat/remote-torrent-adder,https://github.com/bogenpirat/remote-torrent-adder/commit/23118192d125cd203c95bdf1b3c95a99fc06a658,fix settings going stale during service worker lifecycle,1
+96,sfeir-open-source/sfeir-school-angular,https://github.com/sfeir-open-source/sfeir-school-angular/commit/e9ef024cd817e239eb135e27e59aea10108571fb,chore(dependencies): ⬆️ upgrade nx dependencies to angular 19 (#67),0
+97,mikaelvesavuori/figmagic,https://github.com/mikaelvesavuori/figmagic/commit/7672b8b2e80ea386b3832c73d2ceed0d667f0669,chore: deactivate Code Climate as it weirdly uses arm and fails because of it,1
+98,ronreiter/interactive-tutorials,https://github.com/ronreiter/interactive-tutorials/commit/a3e076c93f13e8a8389bf9564377b274e8a725af,Update Pipelines.md,0
+99,remix-run/remix,https://github.com/remix-run/remix/commit/ddf4eefa56a953367e0ac74ed35abac9e5ae375c,"add info about ""data"" method to json deprecation annotation (#10483)",0
+100,kausaltech/kausal-paths,https://github.com/kausaltech/kausal-paths/commit/159c0dfab6ad6ba5dfaa4c7dd22683317bf6a89a,"Saskatoon: Add corporate AFOLU sector, update corporate datasets",0
+101,awslabs/visual-asset-management-system,https://github.com/awslabs/visual-asset-management-system/commit/9a49bd123d071fb42f240c7a5b005d62cad78582,Release/2.3.2 (#231),0
+102,XpressAI/xai-gpt-agent-toolkit,https://github.com/XpressAI/xai-gpt-agent-toolkit/commit/74c4f7a5a60b8e630431829899a4fbdf58e26a96,Update README,0
+103,pavelgonchar/colornet,https://github.com/pavelgonchar/colornet/commit/dcda7ee4821af652ba825a4494c9a97c5c666abf,Update README.md,0
+104,simplejson/simplejson,https://github.com/simplejson/simplejson/commit/5f9f96fe83fb33d371d35d99ae028a8e7c0f574f,Merge pull request #339 from timfel/patch-1,0
+105,SocketDev/socket-sdk-js,https://github.com/SocketDev/socket-sdk-js/commit/ed1643363d47dc97682d5802b9b6f6839eff140e,Use standard Error options for cause,0
+106,tkem/cachetools,https://github.com/tkem/cachetools/commit/59d4db25cd7e75a49886bdf5e1a01665811b935f,Drop support for cache(self) returning None in @cachedmethod.,0
+107,microsoft/playwright,https://github.com/microsoft/playwright/commit/04e670c909969869cb45ed3061dc17f726501b47,fix(locator): do not explode locators (#34104),1
+108,gregrickaby/viewer-for-reddit,https://github.com/gregrickaby/viewer-for-reddit/commit/8675167e82e9d49c3e4b678953c2c48126db2a96,Bump typescript-eslint from 8.48.1 to 8.49.0 (#697),0
+109,huggingface/diffusers,https://github.com/huggingface/diffusers/commit/9731773d390c1855af65f6446a7bf9ba991bcc01,[CI] Torch Min Version Test Fix (#10491),0
+110,hzrd149/nostrudel,https://github.com/hzrd149/nostrudel/commit/afad03daec00942450c8945a99841e5e1b3bdd09,Fix github pages deploy again,1
+111,yan-hao-tian/ConTNet,https://github.com/yan-hao-tian/ConTNet/commit/a3699f49f5afbb9a9b264e9de270405ddef82f54,Update README.md,0
+112,jpadilla/pyjwt,https://github.com/jpadilla/pyjwt/commit/a3d54b05a5a4cac63ba0320f4e82a931165fd7c6,"Fix #1022: Map `algorithm=None` to ""none"" (#1056)",1
+113,hyperledger-cacti/cacti,https://github.com/hyperledger-cacti/cacti/commit/268462f9060f0118ca993dc5622251261fbe4f4a,"docs(readme): updated vscode, licence, openssf, issue badges",0
+114,kyxap/koreader-calibre-plugin,https://github.com/kyxap/koreader-calibre-plugin/commit/6159061c7925738cbd624595fc2bc6babed12be1,"Removing "":"" from bug tittle (#69)",1
+115,Oyl-Wallet/oyl-sdk,https://github.com/Oyl-Wallet/oyl-sdk/commit/416a3995bd6880f1ab257868f06502314b00133c,merge main,0
+116,jpmorgan-payments/embedded-finance,https://github.com/jpmorgan-payments/embedded-finance/commit/65ff83875837db45c8c6d8cf22d66d4b49db0ed3,Refactor form layout in IndividualStepForm.tsx and InitialStepForm.tsx,0
+117,h3poteto/whalebird-desktop,https://github.com/h3poteto/whalebird-desktop/commit/c85a48eb236cbdf2800c120f0454d56bbdec33a5,New translations translation.json (Norwegian),0
+118,elie222/inbox-zero,https://github.com/elie222/inbox-zero/commit/f5f8209cb7bd754c0f1afef88b78aca63d1c13f2,Add report mistake to history tab,0
+119,AdguardTeam/AdGuardVPNExtension,https://github.com/AdguardTeam/AdGuardVPNExtension/commit/e7d6d632a070bc382daf3e4a8ca9947638ea8f8f,skipci: Automatic increment build number,0
+120,duyet/clickhouse-monitoring,https://github.com/duyet/clickhouse-monitoring/commit/16c1843de0a3c1402ef08728290890f3081825c8,fix: replace timeout command with portable bash loop for ClickHouse health check,1
+121,getsentry/sentry-python,https://github.com/getsentry/sentry-python/commit/1041dbb6b2aec9d75b323e57a65ef2c02bed750e,tests: Move anthropic under toxgen (#4348),0
+122,joshuafuller/ATAK-Maps,https://github.com/joshuafuller/ATAK-Maps/commit/ee018683eb6df1cc0fe8cc3e9fdd453fa95e6aed,Update semantic-release configuration to dynamically name ZIP assets with the next release version for improved clarity in releases.,0
+123,wdm0006/pygeohash,https://github.com/wdm0006/pygeohash/commit/0589b1af326e3771ead3a7156ea017a05444920c,Security Scanning (#37),0
+124,skillrecordings/egghead-next,https://github.com/skillrecordings/egghead-next/commit/4678100fe92fe708a710e4ee0eb511585e3b01f6,feat: add promotional copy to ActiveSale component for workshop urgency,0
+125,namoshizun/TradePy,https://github.com/namoshizun/TradePy/commit/34f1be0f9f218e782ef05862c9fc744bfee67a58,Merge pull request #52 from eromoe/patch-2,1
+126,vercel/on-demand-isr,https://github.com/vercel/on-demand-isr/commit/0650cadc8a772b426dae7c3258375030c5cecf0d,Update dependencies for React Flight RCE advisory,0
+127,AIGNE-io/aigne-hub,https://github.com/AIGNE-io/aigne-hub/commit/3f68d7da64056f1dbd0aac7595fe07e248f8f157,chore: add aigne hub docs (#416),0
+128,CoderWanFeng/python-office,https://github.com/CoderWanFeng/python-office/commit/cbe4fc27461dc6e252d40e74a25f0d8932ad4da0,删除无用注释、增加版本号,0
+129,ronreiter/interactive-tutorials,https://github.com/ronreiter/interactive-tutorials/commit/aff50804e1040147fc8cf411f0894789faec4664,fix boot dev golang course link (#842),0
+130,awslabs/visual-asset-management-system,https://github.com/awslabs/visual-asset-management-system/commit/6d32f9019404599aed0547ac2c9296aa957bb724,Release/2.4.1 (#236),1
+131,wdm0006/pygeohash,https://github.com/wdm0006/pygeohash/commit/2ffaf4fc31fb53e2dd96ac1358bc5e86b91c26ab,Fix invalid escape sequence '\*' (#49),1
+132,PaloAltoNetworks/docusaurus-openapi-docs,https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/commit/090d038934f65bd1da1fba0971aeaac084756b79,Update deploy-preview.yml,0
+133,ag2ai/FastStream,https://github.com/ag2ai/FastStream/commit/37345fdf53471ea6f5bf45b0a062a8c16d80ce15,Merge pull request #2545 from ag2ai/reopen/2513,0
+134,bitfocus/companion-module-zoom-osc-iso,https://github.com/bitfocus/companion-module-zoom-osc-iso/commit/a9617d9a28c6f029581c28588a24598c3c9cf261,build(deps): bump form-data from 2.5.2 to 2.5.5 (#238),0
+135,vinitkumar/.vim,https://github.com/vinitkumar/.vim/commit/cd947ca73a987da35804a358f5079f3352935961,feat: new screenshot,0
+136,architv/chcli,https://github.com/architv/chcli/commit/e9e387b9a85c6b64bc74b1a7c5b85baa4d4ea7d7,Merge pull request #6 from t-darxt/master,0
+137,benjipeng/benjipeng,https://github.com/benjipeng/benjipeng/commit/ee59a86d7864b5ad066102adc2f04eb89abc3a57,Update README.md,0
+138,huggingface/diffusers,https://github.com/huggingface/diffusers/commit/f7b79452b4f8693ed09e572f83909d95331ad884,[modular] fix flux modular pipelines for t2i and i2i (#12272),1
+139,python/typing_extensions,https://github.com/python/typing_extensions/commit/1ee20f7c4a4031a690123f013bf048fe7d79cbed,Fix typos in `TypeIs` docstring (#524),0
+140,llm-workflow-engine/llm-workflow-engine,https://github.com/llm-workflow-engine/llm-workflow-engine/commit/8400ed75a07a95971db949696e62bbee265c1a23,0.22.15,0
+141,django/django,https://github.com/django/django/commit/5ca470a52e99b84446c838416fbdac921bfb8146,Refs #35581 -- Reduced implementation dependencies in mail tests.,0
+142,SocketDev/socket-sdk-js,https://github.com/SocketDev/socket-sdk-js/commit/0a6cb829535f348b970f6d4b3aba5ede3e5c973d,Update provenance workflow SHA reference,0
+143,pyca/cryptography,https://github.com/pyca/cryptography/commit/7cfb01e22078ba8a7e10c05a9bb86fe6cb455ede,chore(deps): bump uv from 0.7.15 to 0.7.17 (#13121),0
+144,pallets-eco/wtforms,https://github.com/pallets-eco/wtforms/commit/310c0b33a266993c3774cd0f28943dc351edda37,doc: update RTD configuration,0
+145,josephlim94/python_janus_client,https://github.com/josephlim94/python_janus_client/commit/68b7ca7de34e56ec61f27d76be951b393bc75343,update imports,0
+146,jimy-byerley/pymadcad,https://github.com/jimy-byerley/pymadcad/commit/25694b4adc8dfe60a27191a4609ddf16bbf7daf9,"fixed wrong derivatives in joints based on quaternions, fixed frequent singularities in Kinematic.grad, fixed freezes due to events rush in during graphical kinematic manipulation",1
+147,benjipeng/benjipeng,https://github.com/benjipeng/benjipeng/commit/927c3a8f9628d89464ec9d0d2e36c16f179f6a55,Update README.md,0
+148,RacyMind/kalkulator-dla-przedsiebiorcy-vue,https://github.com/RacyMind/kalkulator-dla-przedsiebiorcy-vue/commit/2dfef942986d9db508fd8c3780867d222a50ac63,feature/polish-bonds (#144) (#146),0
+149,python/typing_extensions,https://github.com/python/typing_extensions/commit/59d2c20858ac527516ebad5a89c05af514dac94a,Fix off by one in pickle protocol tests (#618),1
+150,niklasramo/dragdoll,https://github.com/niklasramo/dragdoll/commit/1722844942e26dd74cf061630fc36eef36d7b811,Update react package README.,0
+151,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/commit/aae146987f3ded82dc631dc1f194863917c575b4,FIX deprecate `stable_cumsum` (#32258),1
+152,withastro/astro,https://github.com/withastro/astro/commit/ce92b62201a047afff597d7267c2ad81c02104fa,ci: add missing checkout step (#13227),1
+153,finos/FDC3,https://github.com/finos/FDC3/commit/3ea79c8e5ba7cf5421801059e05814e07fc7fd48,Bump js-yaml from 3.14.1 to 3.14.2,0
+154,jpadilla/pyjwt,https://github.com/jpadilla/pyjwt/commit/93f187f8ea503f5d1d0ea197f5e950fac37db1cb,doc: Document claims sub and jti (#1088),0
+155,bear/parsedatetime,https://github.com/bear/parsedatetime/commit/2a4b16901794f8dc71721d51aef6e1ecd643868b,Merge pull request #287 from chu11/fix_typos,0
+156,withastro/astro,https://github.com/withastro/astro/commit/9721f4a69f0fca389f146a5b8051cc17a34cdb0f,feat(cloudflare): global env (#13444),0
+157,catalystneuro/neuroconv,https://github.com/catalystneuro/neuroconv/commit/248601c8ce3d162c694dfa17a645372dfdee874b,post release version bump,0
+158,sqlalchemy/mako,https://github.com/sqlalchemy/mako/commit/91b120725753beb34c8072ebd56e266ddada533b,#FIELD!,0
+159,sogebot/sogeBot,https://github.com/sogebot/sogeBot/commit/004e4bb161320f8c6eaed80f73e418227772ceb0,build: 23.5.5,0
+160,destruc7i0n/bedrock-dot-dev,https://github.com/destruc7i0n/bedrock-dot-dev/commit/347e491752cd3c52fde9fa4ceca7c0994968d01e,migrate to astro (#46),0
+161,vinitkumar/.vim,https://github.com/vinitkumar/.vim/commit/6f2422b435f63a37472e5c2866d8b77c5c29fe01,fix: latest vim config,0
+162,Uberi/speech_recognition,https://github.com/Uberi/speech_recognition/commit/e61f29eb2b22bff2c25e9e6135f81f8735dcef44,[docs] Define Segment dict,0
+163,google/matched_markets,https://github.com/google/matched_markets/commit/ed8757d0d8908ee3e81bf86602af479d1c5169fe,Update the infer_frequency function in utils.py to be compatible with Pandas 2.0,1
+164,jpadilla/pyjwt,https://github.com/jpadilla/pyjwt/commit/9085670a1f69de3e86c7d122317c3b2707e0123b,"Fixes #1039: Add iss, issuer type checks (#1040)",1
+165,tutur3u/platform,https://github.com/tutur3u/platform/commit/e6329cd81cdfc28ac8bbff91523f5a57b97925bd,Fixed event locked (#2340),1
+166,pydata/bottleneck,https://github.com/pydata/bottleneck/commit/bf18fd5044dc0813dc38be62016b0d52b6f67fd6,MNT: fix missing `build-backend` key in pyproject.toml,1
+167,AIGNE-io/aigne-hub,https://github.com/AIGNE-io/aigne-hub/commit/74787d0cc4b3c91b06d9ee7f535eae361231439c,fix: update error request traceid,1
+168,allenai/DecomP,https://github.com/allenai/DecomP/commit/8b157f6fe9ff5676ae51bd054f1df7b015adf278,Fix formatting,0
+169,Alchemist0823/three.quarks,https://github.com/Alchemist0823/three.quarks/commit/aae3ac25a37d3c464fb168169ce33c86d4f41d8a,fix bugs in emitter shape and add rectangle emitter,1
+170,joshuafuller/ATAK-Maps,https://github.com/joshuafuller/ATAK-Maps/commit/ca0f7584d22388ec7ba73328cf7212227a3af385,fix: clarify docs phrasing (#50),0
+171,commercetools/merchant-center-application-kit,https://github.com/commercetools/merchant-center-application-kit/commit/4e2364d85ce294a799d83f47c67c8eb40b8aa234,fix(mc-scripts): do not start login cli server if address is already in use (#3848),1
+172,i2y/castella,https://github.com/i2y/castella/commit/dbd3669a26fb7e66fd70a5c9adcb496c3be86b05,release: bump version to 0.2.2,0
+173,h3poteto/whalebird-desktop,https://github.com/h3poteto/whalebird-desktop/commit/98f3668039eb78bb8fcb9f2b7252b4251fb3ab8f,Merge pull request #5131 from h3poteto/renovate/eslint-plugin-react-7.x-lockfile,0
+174,pypa/packaging,https://github.com/pypa/packaging/commit/9375ec2eff48257967c97d331b9a76019e95bdb0,Re-add tests for Unicode file name parsing (#863),0
+175,betodealmeida/python-rison,https://github.com/betodealmeida/python-rison/commit/b77e5bc7cb1a198f2cbf0366bf9acc10b8e67dd5,Merge pull request #7 from betodealmeida/fix_for_plus,0
+176,ArtBlocks/artbot,https://github.com/ArtBlocks/artbot/commit/14dc3556630ae74c42ca482ce2ea0e666b9ccd12,Merge pull request #726 from ArtBlocks/rollback-last-merge-c24c1b4,0
+177,python/typing_extensions,https://github.com/python/typing_extensions/commit/8092c3996f4902ad9c74ac2d1d8dd19371ecbaa3,fix `TypeAliasType` union with `typing.TypeAliasType` (#575),1
+178,biothings/myvariant.info,https://github.com/biothings/myvariant.info/commit/855bbbe391827b8d4b1c8d7d8f591568cd6bd768,fixed some tests,1
+179,django/django,https://github.com/django/django/commit/7091801e046dc85dba2238ed4eaf0b3f62bcfc7f,"Fixed #36471 -- Added support for __coveredby GIS lookup and Collect, GeoHash, IsValid on MariaDB 12.0.1+.",1
+180,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/commit/b1b01a1611e1f5af939e12e070e8bfad17ce25b2,FEA Add support for arbitrary metrics and informative initialization to MDS (#32229),0
+181,hzrd149/nostrudel,https://github.com/hzrd149/nostrudel/commit/e4990858463435df03f0490a1e6312eec50c2bdf,make channel optional,0
+182,Pinelab-studio/pinelab-vendure-plugins,https://github.com/Pinelab-studio/pinelab-vendure-plugins/commit/8aad5e92f9b79c6261e835f714011dca9c891452,chore: lint fix,0
+183,pyca/cryptography,https://github.com/pyca/cryptography/commit/ec5312dc9cba377638df909185b8e5a0356c315c,chore(deps): bump peter-evans/create-pull-request from 7.0.6 to 7.0.7 (#12507),0
+184,betodealmeida/shillelagh,https://github.com/betodealmeida/shillelagh/commit/1515ae132b7f334fc08c1429d397fdbab2a4c9e7,chore: release 1.3.6 (#519),0
+185,kubev2v/forklift-console-plugin,https://github.com/kubev2v/forklift-console-plugin/commit/e8ae6c31a07d51d0e86f51ac1dade63ea6b0ecc0,Resolves: MTV-3585 | Warm migration progress indicator DiskTransfer remains unchecked (#2077),1
+186,lerna/lerna,https://github.com/lerna/lerna/commit/38428b95a02db82ec9527654eb4e2fea1497a672,chore(deps-dev): bump tmp from 0.2.3 to 0.2.4 (#4215),0
+187,nerolis-lab/nerolis-lab,https://github.com/nerolis-lab/nerolis-lab/commit/577b837b570fef7439aa1bbff19b20d5a9bda304,chore(ingredients): Use array for ingredient0,0
+188,XpressAI/xai-gpt-agent-toolkit,https://github.com/XpressAI/xai-gpt-agent-toolkit/commit/362d94ace5688e4ef524c01da3ef8882ddc29dea,maintenance (#9),1
+189,sogebot/sogeBot,https://github.com/sogebot/sogeBot/commit/25614b8673af03b0d118fce62454472988d8eba1,build: 23.6.5,0
+190,niklasramo/dragdoll,https://github.com/niklasramo/dragdoll/commit/5cd6bbde4ca6564d03b2aa61971f79d611963f3c,DragDoll v0.12.0 + DragDoll React v0.2.0 (#24),0
+191,hyperledger-cacti/cacti,https://github.com/hyperledger-cacti/cacti/commit/49a185e9e9cb51f647d21339b2977a3091ad6425,build(deps): fix CVE-2025-27152 upgrade axios >=1.8.2,0
+192,mikaelvesavuori/figmagic,https://github.com/mikaelvesavuori/figmagic/commit/ed6e1e549e99b3573dc5171428d03103972f706c,feat(scss-variables-output): add support for outputting SCSS variables,0
+193,react-native-community/upgrade-helper,https://github.com/react-native-community/upgrade-helper/commit/3115d2ce70f446a8faba1f74e4f87b7bd3b9aaf0,feat: add warning for RN 0.77,0
+194,Laer-Smart/2anki.net,https://github.com/Laer-Smart/2anki.net/commit/8b4be760aad758420e14d799f25ccd5f0efe1529,Fix open redirect vulnerability in getRedirect function (#1849),1
+195,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/commit/428a8cbdcbc0241c40209ac68653ac11b9e9e505,FIX Substitute validate_data when both _check_feature_names and _check_n_features are used (#32481),1
+196,RacyMind/kalkulator-dla-przedsiebiorcy-vue,https://github.com/RacyMind/kalkulator-dla-przedsiebiorcy-vue/commit/c3377ceb2a246b6e5fab62f3c225ebf3856fd9e8,Dev/5.9 (#142),0
+197,simplejson/simplejson,https://github.com/simplejson/simplejson/commit/d08eeafaa4800dcd3e66e430bf064e98feaef111,Merge pull request #329 from simplejson/key-cache,0
+198,betodealmeida/shillelagh,https://github.com/betodealmeida/shillelagh/commit/467142b981d9444fed2e16fb2e22e6a619d360a7,feat: types in alias (#518),0
+199,owncloud/cdperf,https://github.com/owncloud/cdperf/commit/eda4871139f495a33d98dde4cc5ed14c9d8f4a21,[OCISDEV-628] Add new test to simulate LDAP writes from a user,0
+200,aorwall/moatless-tools,https://github.com/aorwall/moatless-tools/commit/6a85465740490aa619f2133762c4f977fbe84f7d,Fix disabled thoguhts in few shots in ReAct prompt,1

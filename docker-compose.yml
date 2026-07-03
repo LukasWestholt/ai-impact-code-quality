@@ -1,0 +1,28 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: github_crawler_cache
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: >
+      redis-server 
+      --save 60 1 
+      --loglevel notice
+
+  redis-insight:
+    image: redis/redisinsight:latest
+    container_name: redis_ui
+    restart: always
+    ports:
+      - "5540:5540"
+    volumes:
+      - redis_insight_data:/data
+    depends_on:
+      - redis
+
+volumes:
+  redis_data:
+  redis_insight_data:

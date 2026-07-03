@@ -1,0 +1,96 @@
+# AI-impact mining study: all tunables in one declarative, publishable file.
+# Thresholds here are a STARTING POINT (paper §3.3), not gospel: the discovery
+# stage may relax them adaptively to hit the cohort + snowball targets. The
+# final values actually used are echoed into data/out/RESULTS.md.
+
+observation_window:
+  start: 2022-06-01        # Copilot general availability
+  # Paper states "through 2024", but this run executes in mid-2026 and most
+  # S1/S2 signals (CLAUDE.md, Cursor, agent co-author trailers) are 2024-2025;
+  # extended to capture the agentic-AI era. Deviation noted in RESULTS.md.
+  end: 2025-12-31
+
+snapshot:
+  offset_days: 180         # T-6 / T+6 half-window
+
+  # Paper says created<2020 / >=20 stars, but that + a 2023-2025 AI signal is
+  # near-empty (AI-marker repos are recent and often small). The study only needs
+  # a pre-signal baseline, so we require the repo to predate the AI era and relax
+  # stars per the gate ladder. Repos without an adequate baseline are still
+  # dropped at clone time (signal-at-creation / observation-window guards). Noted
+  # as a deviation in RESULTS.md.
+inclusion:
+  created_before: 2024-01-01
+  min_stars: 10
+  languages: [Python, TypeScript]
+  # Post-clone quality gates are tracked per repo and re-applied at analysis time
+  # (so they can be retuned by editing here + re-running `stats`/`report`, no
+  # re-measurement). Values below are the `min_keeps_all` boundaries from
+  # `ai-impact gate-report` on the first (T±6) run; they sit at the cohort's
+  # lower edge and exclude no one. Increase toward the paper to tighten; run
+  # gate-report to re-read boundaries after any re-measure (they shift per run).
+  # Paper values (cohort cost): min_loc 1000 (-78) / contributors 2 (-44) /
+  # commits_per_month 1 (-198) / fork_diverging 100.
+  min_loc: 6               # paper: 1000 (non-comment, non-blank, primary lang)
+  min_contributors: 1      # paper: 2
+  min_commits_per_month: 0 # paper: 1 (per ~6-month window)
+  fork_min_diverging_commits: 0  # paper: 100
+  # Doc/dataset/config-only repo exclusion + language/tooling-switch exclusion.
+  # Non-binding defaults (keep all); tighten toward the paper to enforce.
+  doc_min_primary_share: 0.0      # paper: 0.25 (primary-lang share of code)
+  doc_max_non_code_ratio: 1.0     # paper: 0.60 (MD/YAML/JSON file share)
+  exclude_language_switch: false  # paper: true (dominant lang flips T-6->T+6)
+
+discovery:
+  target_treated: 200      # ~100 Python + ~100 TypeScript
+  target_control: 200
+  snowball_min_share: 0.10 # ≥10% of each arm must be snowball-origin
+  snowball:
+    max_depth: 2
+    expand_by: [dependencies, contributors, forks]
+
+signals:
+  # DOCUMENTATION ONLY, not read by code. The authoritative lists are in
+  # signal.py (ALL_TOOLS for S1/S2, _S3_PATTERNS for S3); keep these in sync.
+  s1_example_files: ["CLAUDE.md", ".cursorrules", ".github/copilot-instructions.md"]
+  s2_trailers: ["Co-authored-by: Claude", "Co-authored-by: GitHub Copilot"]
+  # Whole-word, case-insensitive regexes matched in commit messages (verbatim
+  # from signal.py._S3_PATTERNS):
+  s3_keywords: ['\bcopilot\b', '\bai[- ]generated\b', '\bgenerated (by|with) (ai|claude|copilot|cursor)\b']
+  # S3 policy (asymmetric, implemented in run_production.py + pipeline.py):
+  #  - treatment: S1/S2 only (S3 keyword dates too noisy for the main spec)
+  #  - control screen: ALWAYS includes S3 (drop any AI-hinting repo from
+  #    controls, so undetected adopters don't attenuate the DiD)
+  #  - S3-only treated repos are measured + reported as a sensitivity analysis
+  #    (SENSITIVITY_S3.md), flagged needs_manual_confirmation.
+  # This `include_s3` flag only affects the standalone `ai-impact measure` CLI.
+  include_s3: false
+  # Sensitivity analysis (NOT YET IMPLEMENTED): re-run stats with the treatment
+  # date shifted earlier by these many days to bound undetected pre-signal use.
+  shifted_treatment_days: [30, 60, 90]
+
+bugfix:
+  strong_tokens: [fix, bug, patch, resolve]
+  contextual_tokens: [issue, error]      # require a fixing-verb context
+
+stats:
+  alpha: 0.05
+  bootstrap_resamples: 10000
+  fdr_method: fdr_bh
+  primary_contrast: [T-6, T+6]
+  secondary_contrast: [T-1, T+1]
+
+tools:
+  container_runtime: auto  # auto | podman | docker
+  image_tag: "mining-tools:3"  # v3: adds jscpd (duplication); v2 ignored E501
+  tool_timeout_seconds: 600
+  max_repo_size_kb: 400000  # measurement cap: only repos <= 400 MB are measured
+  # Detection cap: blobless detection (commits+trees, a fraction of repo size)
+  # runs up to 10 GB, so big repos are still CLASSIFIED treated/control (and
+  # counted in the flow) even though they're too big to measure into N.
+  detect_max_repo_size_kb: 10000000
+
+validation:
+  bugfix_sample_size: 200
+
+seed: 42                   # reproducible bootstrap + sampling

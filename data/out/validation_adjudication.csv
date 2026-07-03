@@ -1,0 +1,22 @@
+id,predicted_label,rater_a,rater_b,commit_url,message,final_label
+20,1,0,1,https://github.com/cool-team-official/cool-admin-midway/commit/770a1cc91661b4919460d62906cf68d22203388a,fix pg,1
+21,1,0,1,https://github.com/Alchemist0823/three.quarks/commit/9de50b79da201febfb19e9bab0d9679b528344f2,Upgrade Three.js from 0.165.0 to 0.182.0 (#106),1
+31,1,1,0,https://github.com/NginxProxyManager/nginx-proxy-manager/commit/221c3eddbc5d2b73b1c11020ec13fb481f954be2,Merge pull request #4919 from lastsamurai26/develop,0
+65,1,0,1,https://github.com/ronreiter/interactive-tutorials/commit/9945a933ce28547c81bc9a99ad5e89ff71669dcd,fix chapters (learn-c.org/de),0
+66,1,1,0,https://github.com/kirill-markin/chatgpt-telegram-bot-telegraf/commit/ab68bd8d0e5dba7b9478807ccc8d0e6e72112c97,fix: Update GPT model version in configuration files,1
+71,1,1,0,https://github.com/owncloud/cdperf/commit/a0f2b01fb28d0b7aaf803037e72d60ab8376f816,fix typo (#72),0
+74,1,1,0,https://github.com/kubev2v/forklift-console-plugin/commit/51a61013665459c0f7c492f38afbb091d74238f3,Fix cypress and pr template,1
+83,1,0,1,https://github.com/Manzoomeh/BasisCore.Server.Edge/commit/bad458d9d095b02873e39061e61daf1665092d05,Merge pull request #116 from Manzoomeh/qamsari/115-fix-cert-chain-error,1
+84,1,1,0,https://github.com/destruc7i0n/bedrock-dot-dev/commit/83effc9f55a8315fb4d88c0ea45df537608aadd0,next 16 (#43),1
+85,1,0,1,https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/commit/583f64666d88e123170c8a4f6c78618ac1c0279f,Fix nested anyOf/oneOf schema rendering with lazy tabs (#1248),1
+91,0,1,0,https://github.com/PrefectHQ/prefect/commit/b412e3214935e16b48270c9359b5939f5aab8c1a,Ignore errors when cleaning up after deploy integration test (#15768),1
+101,1,1,0,https://github.com/awslabs/visual-asset-management-system/commit/9a49bd123d071fb42f240c7a5b005d62cad78582,Release/2.3.2 (#231),0
+109,1,1,0,https://github.com/huggingface/diffusers/commit/9731773d390c1855af65f6446a7bf9ba991bcc01,[CI] Torch Min Version Test Fix (#10491),1
+110,1,0,1,https://github.com/hzrd149/nostrudel/commit/afad03daec00942450c8945a99841e5e1b3bdd09,Fix github pages deploy again,1
+114,1,0,1,https://github.com/kyxap/koreader-calibre-plugin/commit/6159061c7925738cbd624595fc2bc6babed12be1,"Removing "":"" from bug tittle (#69)",0
+152,0,0,1,https://github.com/withastro/astro/commit/ce92b62201a047afff597d7267c2ad81c02104fa,ci: add missing checkout step (#13227),1
+175,1,1,0,https://github.com/betodealmeida/python-rison/commit/b77e5bc7cb1a198f2cbf0366bf9acc10b8e67dd5,Merge pull request #7 from betodealmeida/fix_for_plus,1
+178,1,0,1,https://github.com/biothings/myvariant.info/commit/855bbbe391827b8d4b1c8d7d8f591568cd6bd768,fixed some tests,1
+188,0,0,1,https://github.com/XpressAI/xai-gpt-agent-toolkit/commit/362d94ace5688e4ef524c01da3ef8882ddc29dea,maintenance (#9),0
+190,1,1,0,https://github.com/niklasramo/dragdoll/commit/5cd6bbde4ca6564d03b2aa61971f79d611963f3c,DragDoll v0.12.0 + DragDoll React v0.2.0 (#24),1
+191,1,1,0,https://github.com/hyperledger-cacti/cacti/commit/49a185e9e9cb51f647d21339b2977a3091ad6425,build(deps): fix CVE-2025-27152 upgrade axios >=1.8.2,1

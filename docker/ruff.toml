@@ -1,0 +1,12 @@
+# Fixed, project-independent ruff ruleset for the AI-impact study.
+# NEVER edit between runs (except via an image-tag bump); lint-count changes
+# must reflect code changes, not rule changes.
+# Invoked as: ruff check --config /config/ruff.toml --no-cache <src>
+line-length = 88
+
+[lint]
+select = ["E", "F", "W"]
+# E501 (line-too-long) is a formatting convention that varies per repo (88 vs
+# 100 vs 120); counting it would make the lint metric reflect each repo's style
+# config rather than code quality. Excluded so the metric stays meaningful.
+ignore = ["E501"]

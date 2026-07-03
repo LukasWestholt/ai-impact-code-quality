@@ -1,0 +1,11 @@
+{
+  "name": "mining-eslint",
+  "private": true,
+  "type": "module",
+  "description": "Isolated, pinned ESLint toolchain for the AI-impact study. Never depends on the analyzed repo's own eslint config or node_modules.",
+  "dependencies": {
+    "eslint": "9.18.0",
+    "typescript": "5.7.3",
+    "typescript-eslint": "8.21.0"
+  }
+}

@@ -1,0 +1,94 @@
+[project]
+name = "ai-impact-code-quality-github"
+version = "0.1.0"
+description = "Analyze GitHub repositories to measure code quality impact of AI coding tools"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Johannes Holzhauer", email = "tv80ovam@studserv.uni-leipzig.de" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "githubkit>=0.15.4",
+    "gitpython>=3.1.47",
+    "jinja2>=3.1",
+    "lizard>=1.22.1",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "pydantic>=2.13.3",
+    "pydantic-settings>=2.14.0",
+    "pyyaml>=6.0",
+    "radon>=6.0.1",
+    "redis>=5.0.0",
+    "rich>=15.0.0",
+    "scipy>=1.14",
+    "statsmodels>=0.14",
+    "typer>=0.25.0",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+    "pytest>=8.0.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.15.12",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.scripts]
+ai-impact = "ai_impact_code_quality_github.cli:run"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 80
+
+[tool.ruff.lint]
+select = [
+    "ALL",
+]
+ignore = [
+    "COM812", # trailing-comma-missing: conflicts with ruff formatter
+    "COM819", # trailing-comma-prohibited: conflicts with ruff formatter
+    "FBT001", # boolean-type-hint-positional-argument
+    "FBT002", # boolean-default-value-positional-argument
+    "FBT003", # boolean-positional-value-in-call
+    "TC001",  # typing-only-first-party-import
+    "TC002",  # typing-only-third-party-import
+    "TC003",  # typing-only-standard-library-import
+    "TRY301", # raise-within-try
+    "TRY400", # error-instead-of-exception
+    "UP045",  # non-pep604-annotation-optional
+    "TD002",  # missing author in TODO
+    "TD003",  # missing issue link for TODO
+    "TD004",  # missing colon in TODO
+    "FIX002", # line contains TODO
+    "S607",   # partial executable path; git/pdflatex are called via PATH by design
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests: assert is fine, no docstrings/type annotations required, long lines ok
+"tests/**" = ["S101", "D", "ANN", "E501", "PLR", "PT", "RUF059"]
+# CLI lazily imports heavy modules (pandas/matplotlib/scipy) inside commands so
+# `ai-impact --help` stays fast; allow non-top-level imports there.
+"src/ai_impact_code_quality_github/cli.py" = ["PLC0415"]
+# One-off execution script: prints, long lines, and loose helpers are fine.
+"run_production.py" = ["T201", "E501", "INP001", "ANN", "D103"]
+# Report emits long-form Markdown/LaTeX documents as string literals; 80-col on
+# embedded prose is counterproductive and can't be per-line noqa'd inside
+# triple-quoted strings.
+"src/ai_impact_code_quality_github/report.py" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "lf"
+
